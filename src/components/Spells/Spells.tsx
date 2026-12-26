@@ -43,7 +43,7 @@ export const Spells: React.FC = () => {
       <Navbar />
       <div className={styles.container}>
         <SearchPanel
-          title="Grimório"
+          title="Magias"
           filter={filter}
           onFilterChange={setFilter}
           placeholder="Fireball..."

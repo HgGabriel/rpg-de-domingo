@@ -73,7 +73,7 @@ export const Monster: React.FC = () => {
       <Navbar />
       <div className={styles.container}>
         <SearchPanel
-          title="Bestiário"
+          title="Monstros"
           filter={filter}
           onFilterChange={setFilter}
           placeholder="Aboleth..."

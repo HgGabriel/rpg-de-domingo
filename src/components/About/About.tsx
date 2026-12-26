@@ -8,7 +8,6 @@ export const About: React.FC = () => (
     <Navbar />
 
     <main className={styles.panel}>
-      <span className={styles.kicker}>Grimório</span>
       <h1>Sobre o RPG de Domingo</h1>
       <p>
         O RPG de Domingo nasceu das sessões de RPG de mesa no fim de semana. A ideia é ter

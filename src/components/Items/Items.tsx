@@ -78,7 +78,7 @@ export const Items: React.FC = () => {
       <Navbar />
       <div className={styles.container}>
         <SearchPanel
-          title="Arsenal"
+          title="Itens"
           filter={filter}
           onFilterChange={setFilter}
           placeholder={source.placeholder}
