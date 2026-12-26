@@ -106,7 +106,6 @@ export const Monster: React.FC = () => {
                     thumbnail={monsterImage(featured.index)}
                     fallback={iconFor(featured.type)}
                     title={featured.name}
-                    tag={featured.tag}
                     onClick={() => loadMonster({ url: monsterUrl(featured.index) })}
                   />
                 ))}

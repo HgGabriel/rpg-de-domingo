@@ -6,18 +6,17 @@ export interface FeaturedMonster {
   index: string;
   name: string;
   type: string;
-  tag: string;
 }
 
 export const featuredMonsters: FeaturedMonster[] = [
-  { index: "owlbear", name: "Owlbear", type: "monstrosity", tag: "ND 3" },
-  { index: "adult-red-dragon", name: "Adult Red Dragon", type: "dragon", tag: "ND 17" },
-  { index: "lich", name: "Lich", type: "undead", tag: "ND 21" },
-  { index: "mimic", name: "Mimic", type: "monstrosity", tag: "ND 2" },
-  { index: "gelatinous-cube", name: "Gelatinous Cube", type: "ooze", tag: "ND 2" },
-  { index: "aboleth", name: "Aboleth", type: "aberration", tag: "ND 10" },
-  { index: "kraken", name: "Kraken", type: "monstrosity", tag: "ND 23" },
-  { index: "treant", name: "Treant", type: "plant", tag: "ND 9" },
+  { index: "owlbear", name: "Owlbear", type: "monstrosity" },
+  { index: "adult-red-dragon", name: "Adult Red Dragon", type: "dragon" },
+  { index: "lich", name: "Lich", type: "undead" },
+  { index: "mimic", name: "Mimic", type: "monstrosity" },
+  { index: "gelatinous-cube", name: "Gelatinous Cube", type: "ooze" },
+  { index: "aboleth", name: "Aboleth", type: "aberration" },
+  { index: "kraken", name: "Kraken", type: "monstrosity" },
+  { index: "treant", name: "Treant", type: "plant" },
 ];
 
 export interface FeaturedItem {
