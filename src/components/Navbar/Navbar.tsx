@@ -11,18 +11,13 @@ export const Navbar: React.FC = () => {
       <nav className={styles.header_navbar}>
         <ul className={styles.nav_list}>
           <li>
-            <NavLink to="/Home" className={linkClass}>
-              Início
-            </NavLink>
-          </li>
-          <li>
             <NavLink to="/Monster" className={linkClass}>
               Monstros
             </NavLink>
           </li>
 
           <li className={styles.header_logo}>
-            <Link to="/" aria-label="RPG de Domingo">
+            <Link to="/Home" aria-label="Início">
               <img src={dndlogo} alt="" />
             </Link>
           </li>
@@ -30,6 +25,11 @@ export const Navbar: React.FC = () => {
           <li>
             <NavLink to="/Itens" className={linkClass}>
               Itens
+            </NavLink>
+          </li>
+          <li>
+            <NavLink to="/Magias" className={linkClass}>
+              Magias
             </NavLink>
           </li>
           <li>

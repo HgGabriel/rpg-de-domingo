@@ -12,7 +12,7 @@ export const About: React.FC = () => (
       <h1>Sobre o RPG de Domingo</h1>
       <p>
         O RPG de Domingo nasceu das sessões de RPG de mesa no fim de semana. A ideia é ter
-        um lugar rápido para consultar monstros e itens no meio da partida, sem precisar
+        um lugar rápido para consultar monstros, itens e magias no meio da partida, sem precisar
         folhear o livro.
       </p>
 
@@ -20,6 +20,7 @@ export const About: React.FC = () => (
       <ul>
         <li>Buscar monstros pelo nome e abrir a ficha com pontos de vida, atributos e ações.</li>
         <li>Buscar equipamentos e itens mágicos, com preço, peso, dano e descrição.</li>
+        <li>Consultar as magias da 5ª edição, com alcance, duração e componentes.</li>
         <li>Usar no computador ou no celular.</li>
       </ul>
 

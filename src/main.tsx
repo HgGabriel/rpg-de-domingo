@@ -7,6 +7,7 @@ import { Home } from './components/Home/Home.tsx';
 import { Monster } from './components/Monsters/Monster.tsx';
 import { Items } from './components/Items/Items.tsx';
 import { About } from './components/About/About.tsx';
+import { Spells } from './components/Spells/Spells.tsx';
 
 const router = createBrowserRouter([{
   path: '/',
@@ -23,6 +24,10 @@ const router = createBrowserRouter([{
 {
   path: '/Itens',
   element: <Items />
+},
+{
+  path: '/Magias',
+  element: <Spells />
 },
 {
   path: '/Sobre',

@@ -55,6 +55,23 @@ export interface Item {
   properties?: ApiReference[];
 }
 
+export interface Spell {
+  index: string;
+  name: string;
+  level: number;
+  school: ApiReference;
+  desc: string[];
+  higher_level?: string[];
+  range: string;
+  components: string[];
+  material?: string;
+  ritual: boolean;
+  concentration: boolean;
+  duration: string;
+  casting_time: string;
+  classes?: ApiReference[];
+}
+
 // Guarda as respostas já buscadas, para não pedir de novo o mesmo recurso.
 const cache = new Map<string, unknown>();
 
@@ -71,3 +88,5 @@ export const getList = async (path: string) =>
 export const getMonster = (url: string) => get<Monster>(url);
 
 export const getItem = (url: string) => get<Item>(url);
+
+export const getSpell = (url: string) => get<Spell>(url);

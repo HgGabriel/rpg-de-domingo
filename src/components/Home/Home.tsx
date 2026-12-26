@@ -33,10 +33,10 @@ export const Home: React.FC = () => {
 
           <Card
             thumbnail="https://images.ctfassets.net/swt2dsco9mfe/3L9cJHCimVIMhaAbeoRCU0/60ee5157d2409cdd39e7c3e20c0fb999/dnd_learntoplay_phb_rev.jpg?q=70&w=1200"
-            title="Sobre"
-            desc="Como o RPG de Domingo nasceu e como ele foi feito."
+            title="Magias"
+            desc="Todas as magias da 5ª edição, do truque ao Wish."
             tag="Grimório"
-            to="/Sobre"
+            to="/Magias"
           />
         </div>
       </main>
