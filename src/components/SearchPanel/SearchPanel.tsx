@@ -1,8 +1,8 @@
-import { Link } from "react-router-dom";
 import { ApiReference } from "../../api/dnd";
 import styles from "../../styles/browser.module.scss";
 
 interface SearchPanelProps {
+  title: string;
   filter: string;
   onFilterChange: (value: string) => void;
   placeholder: string;
@@ -15,6 +15,7 @@ interface SearchPanelProps {
 }
 
 export const SearchPanel: React.FC<SearchPanelProps> = ({
+  title,
   filter,
   onFilterChange,
   placeholder,
@@ -27,22 +28,31 @@ export const SearchPanel: React.FC<SearchPanelProps> = ({
 }) => (
   <section className={styles.search_section}>
     <search>
-      <Link className={styles.back_link} to="/Home">
-        ← Início
-      </Link>
-      <h2>Filtrar:</h2>
-      <input
-        className={styles.search_section_input}
-        type="text"
-        placeholder={placeholder}
-        onChange={(e) => onFilterChange(e.target.value)}
-        value={filter}
-      />
+      <h2>{title}</h2>
       {children}
+      <label className={styles.search_field}>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input
+          type="search"
+          placeholder={placeholder}
+          aria-label="Filtrar pelo nome"
+          onChange={(e) => onFilterChange(e.target.value)}
+          value={filter}
+        />
+      </label>
+      {!loading && !error && (
+        <span className={styles.count}>
+          {items.length} {items.length === 1 ? "resultado" : "resultados"}
+        </span>
+      )}
     </search>
 
     <menu className={styles.search_section_menu}>
-      {loading && <p className={styles.menu_message}>Carregando...</p>}
+      {loading &&
+        Array.from({ length: 8 }, (_, i) => <li key={i} className={styles.skeleton} />)}
       {error && (
         <p className={styles.menu_message}>
           Não foi possível carregar a lista. Tente de novo em instantes.
@@ -52,12 +62,15 @@ export const SearchPanel: React.FC<SearchPanelProps> = ({
         <p className={styles.menu_message}>Nada encontrado com esse nome.</p>
       )}
       {items.map((item) => (
-        <li
-          key={item.index}
-          className={item.index === selected ? styles.selected : undefined}
-          onClick={() => onSelect(item)}
-        >
-          {item.name}
+        <li key={item.index}>
+          <button
+            type="button"
+            className={item.index === selected ? styles.selected : undefined}
+            onClick={() => onSelect(item)}
+          >
+            <span className={styles.initial}>{item.name.charAt(0)}</span>
+            {item.name}
+          </button>
         </li>
       ))}
     </menu>
