@@ -545,6 +545,17 @@
   }
 }
 
+@media (max-width: 1100px) {
+  .sheet {
+    grid-template-columns: minmax(13rem, 34%) 1fr;
+
+    .abilities {
+      grid-template-columns: repeat(3, 1fr);
+      row-gap: 1.2rem;
+    }
+  }
+}
+
 @media (max-width: 900px) {
   .page {
     height: auto;
