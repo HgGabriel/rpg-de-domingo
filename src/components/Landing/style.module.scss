@@ -1,6 +1,8 @@
 .screen {
-  width: 100vw;
-  height: 100vh;
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
 
   background: rgb(43, 42, 76);
   background: linear-gradient(
@@ -12,69 +14,103 @@
 
   display: flex;
   flex-direction: column;
-
   justify-content: center;
 
+  // Brilho suave atrás do logo, como uma vela na mesa
+  .glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 60rem;
+    height: 60rem;
+    transform: translate(-50%, -55%);
+    background: radial-gradient(circle, rgba(234, 144, 108, 0.18) 0%, rgba(179, 19, 18, 0.08) 35%, transparent 65%);
+    animation: flicker 6s ease-in-out infinite;
+    pointer-events: none;
+  }
+
   .landing_container {
+    position: relative;
     display: flex;
     flex-direction: column;
     margin: 0 auto;
+    padding: 2rem;
     align-items: center;
-    gap: 2rem;
+    text-align: center;
+    gap: 1.2rem;
 
     .logo {
       width: 30rem;
+      max-width: 85vw;
       height: 14rem;
-      filter: invert(17%) sepia(74%) saturate(7438%) hue-rotate(352deg) brightness(107%) contrast(85%);
+      filter: invert(17%) sepia(74%) saturate(7438%) hue-rotate(352deg) brightness(107%) contrast(85%)
+        drop-shadow(0 0 1.2em rgba(231, 27, 27, 0.35));
+      transition: transform 0.4s, filter 0.4s;
 
-      transition: filter 300ms;
       &:hover {
-        filter: drop-shadow(0 0 2em #e71b1b54);
-        transform: scale(1.1, 1.1);
-        transition: 0.4s;
-        filter: invert(17%) sepia(74%) saturate(7438%) hue-rotate(352deg) brightness(107%) contrast(85%);
+        transform: scale(1.06);
+        filter: invert(17%) sepia(74%) saturate(7438%) hue-rotate(352deg) brightness(107%) contrast(85%)
+          drop-shadow(0 0 2em rgba(231, 27, 27, 0.6));
       }
     }
 
     .title {
       color: white;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+    }
+
+    .tagline {
+      color: var(--cor-secundaria);
+      font-size: 1.15rem;
+      max-width: 30rem;
+      opacity: 0.85;
     }
 
     .button_enter {
       margin-top: 1.5rem;
       color: white;
-      border-radius: 8px;
-      border: 1px solid transparent;
-      padding: 0.6em 1.2em;
-      font-size: 1em;
-      font-weight: 500;
-      font-family: inherit;
-      background-color: #1a1a1a;
-      cursor: pointer;
-      transition: 0.5s;
+      border-radius: 999px;
+      border: 1px solid rgba(234, 144, 108, 0.5);
+      padding: 0.85em 2.6em;
+      font-family: var(--fonte-titulo);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       text-decoration: none;
+      background: linear-gradient(180deg, #1a1a1a, #0b0a1a);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      transition: 0.4s;
 
       &:hover {
         border-color: #ff6464;
-        background-color: #B31312;
-        transform: scale(1.1);
-        
-        
-      }
-      &:focus,
-      &:focus-visible {
-        outline: 4px auto -webkit-focus-ring-color;
+        background: linear-gradient(180deg, #d01b1a, #8e0f0e);
+        transform: scale(1.06);
+        box-shadow: 0 12px 36px rgba(179, 19, 18, 0.55);
       }
     }
   }
 }
 
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
 @media (max-width: 600px) {
-  .screen {
-    .landing_container {
-      .logo {
-        width: 20rem;
-      }
+  .screen .landing_container {
+    .logo {
+      height: 9rem;
+    }
+
+    .tagline {
+      font-size: 1rem;
     }
   }
 }

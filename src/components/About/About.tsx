@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Card } from "../Cards/Card";
 import { Navbar } from "../Navbar/Navbar";
 import homeStyles from "../Home/style.module.scss";
 import styles from "./style.module.scss";
@@ -8,6 +8,7 @@ export const About: React.FC = () => (
     <Navbar />
 
     <main className={styles.panel}>
+      <span className={styles.kicker}>Grimório</span>
       <h1>Sobre o RPG de Domingo</h1>
       <p>
         O RPG de Domingo nasceu das sessões de RPG de mesa no fim de semana. A ideia é ter
@@ -33,11 +34,23 @@ export const About: React.FC = () => (
       </p>
 
       <div className={styles.actions}>
-        <Link to="/Monster">Ver monstros</Link>
-        <Link to="/Itens">Ver itens</Link>
+        <Card
+          size="small"
+          thumbnail="https://images.ctfassets.net/swt2dsco9mfe/7JMkOcQrCV1ubEnFSRyKGC/ba084c8cec4cbfc1c972cd354102285d/bx66w0bwE87WIQT.hero.jpg?q=70&w=600"
+          title="Ver monstros"
+          desc="Abrir o bestiário"
+          to="/Monster"
+        />
+        <Card
+          size="small"
+          thumbnail="https://images.ctfassets.net/swt2dsco9mfe/24zGpu8o1eFqYuWMJlZ2q2/000b6dcbc4a3c6fdbc9170f3989886ec/324009_1920x1342.jpg?q=70&w=600"
+          title="Ver itens"
+          desc="Abrir o arsenal"
+          to="/Itens"
+        />
       </div>
     </main>
 
-    <div className={`${homeStyles.background} ${styles.background}`}></div>
+    <div className={homeStyles.background}></div>
   </div>
 );
