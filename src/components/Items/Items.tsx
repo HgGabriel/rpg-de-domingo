@@ -24,7 +24,7 @@ const sources = [
     desc: "Anéis, varinhas e relíquias",
     placeholder: "Bag of Holding...",
     image: magicItemImage("bag-of-holding"),
-    fit: "contain" as const,
+    fit: "cover" as const,
   },
 ];
 
@@ -123,7 +123,6 @@ export const Items: React.FC = () => {
                   <Card
                     key={featured.index}
                     size="medium"
-                    fit="contain"
                     thumbnail={magicItemImage(featured.index)}
                     fallback={ddLogo}
                     title={featured.name}
