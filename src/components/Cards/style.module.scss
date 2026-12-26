@@ -5,7 +5,7 @@
   align-items: flex-end;
   overflow: hidden;
   border-radius: var(--raio);
-  border: 1px solid var(--borda);
+  border: none;
   background: radial-gradient(circle at 50% 35%, #3b3a66 0%, var(--cor-primaria) 45%, #0b0a1a 100%);
   color: white;
   text-decoration: none;
@@ -14,7 +14,7 @@
   cursor: pointer;
   box-shadow: var(--sombra);
   isolation: isolate;
-  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  transition: transform 0.35s ease;
 
   .card_image {
     position: absolute;
@@ -53,7 +53,6 @@
     padding: 0.2rem 0.55rem;
     border-radius: 999px;
     background: rgba(1, 1, 19, 0.75);
-    border: 1px solid var(--borda);
     color: var(--cor-terciaria);
     font-size: 0.7rem;
     font-weight: 600;
@@ -90,9 +89,6 @@
   &:focus-visible,
   &.active {
     transform: translateY(-6px);
-    border-color: rgba(234, 144, 108, 0.7);
-    box-shadow: 0 22px 46px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(179, 19, 18, 0.35),
-      0 0 32px rgba(179, 19, 18, 0.35);
 
     .card_image {
       transform: scale(1.06);
@@ -102,10 +98,6 @@
     .card_body {
       background-size: 100% 2px;
     }
-  }
-
-  &.active {
-    border-color: var(--cor-terciaria);
   }
 
   // Tamanhos

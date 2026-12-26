@@ -16,22 +16,22 @@ export const Navbar: React.FC = () => {
             </NavLink>
           </li>
 
-          <li className={styles.header_logo}>
-            <Link to="/Home" aria-label="Início">
-              <img src={dndlogo} alt="" />
-            </Link>
-          </li>
-
           <li>
             <NavLink to="/Itens" className={linkClass}>
               Itens
             </NavLink>
+          </li>
+          <li className={styles.header_logo}>
+            <Link to="/Home" aria-label="Início">
+              <img src={dndlogo} alt="" />
+            </Link>
           </li>
           <li>
             <NavLink to="/Magias" className={linkClass}>
               Magias
             </NavLink>
           </li>
+
           <li>
             <NavLink to="/Sobre" className={linkClass}>
               Sobre
