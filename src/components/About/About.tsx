@@ -38,15 +38,22 @@ export const About: React.FC = () => (
           size="small"
           thumbnail="https://images.ctfassets.net/swt2dsco9mfe/7JMkOcQrCV1ubEnFSRyKGC/ba084c8cec4cbfc1c972cd354102285d/bx66w0bwE87WIQT.hero.jpg?q=70&w=600"
           title="Ver monstros"
-          desc="Abrir o bestiário"
+          desc="Abrir a lista"
           to="/Monster"
         />
         <Card
           size="small"
           thumbnail="https://images.ctfassets.net/swt2dsco9mfe/24zGpu8o1eFqYuWMJlZ2q2/000b6dcbc4a3c6fdbc9170f3989886ec/324009_1920x1342.jpg?q=70&w=600"
           title="Ver itens"
-          desc="Abrir o arsenal"
+          desc="Abrir a lista"
           to="/Itens"
+        />
+        <Card
+          size="small"
+          thumbnail="https://images.ctfassets.net/swt2dsco9mfe/3L9cJHCimVIMhaAbeoRCU0/60ee5157d2409cdd39e7c3e20c0fb999/dnd_learntoplay_phb_rev.jpg?q=70&w=600"
+          title="Ver magias"
+          desc="Abrir a lista"
+          to="/Magias"
         />
       </div>
     </main>
