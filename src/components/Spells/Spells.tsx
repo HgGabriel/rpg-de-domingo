@@ -75,8 +75,7 @@ export const Spells: React.FC = () => {
                     size="medium"
                     thumbnail={schoolSeal(featured.school)}
                     title={featured.name}
-                    desc={schoolInfo(featured.school).label}
-                    tag={spellLevel(featured.level)}
+                    desc={`${spellLevel(featured.level)} · ${schoolInfo(featured.school).label}`}
                     onClick={() => loadSpell({ url: spellUrl(featured.index) })}
                   />
                 ))}
