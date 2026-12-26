@@ -1,4 +1,5 @@
 import styles from "./style.module.scss";
+import { Link } from "react-router-dom";
 import dndlogo from "../../assets/D&D-logo.svg";
 
 export const Navbar: React.FC = () => {
@@ -9,17 +10,19 @@ export const Navbar: React.FC = () => {
           <ul className={styles.nav_list}>
 
             <li>
-              <a href="/">Home</a>
+              <Link to="/Home">Home</Link>
             </li>
 
             <li>
               <div className={styles.header_logo}>
-                <img src={dndlogo} alt="" />
+                <Link to="/">
+                  <img src={dndlogo} alt="RPG de Domingo" />
+                </Link>
               </div>
             </li>
 
             <li>
-              <a href="/">Sobre</a>
+              <Link to="/Sobre">Sobre</Link>
             </li>
 
           </ul>

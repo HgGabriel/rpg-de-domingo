@@ -20,10 +20,13 @@ header {
       
       li {
         text-decoration: none;
-        a{
+        a {
           text-decoration: none;
-          &:visited {
-            color: white;
+          color: white;
+          transition: 0.3s;
+
+          &:hover {
+            color: var(--cor-terciaria);
           }
         }
       }
